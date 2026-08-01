@@ -1,0 +1,12 @@
+# MATLAB editor and generated cache files
+*.asv
+*.autosave
+*.m~
+slprj/
+codegen/
+
+# Operating-system metadata
+.DS_Store
+Thumbs.db
+
+# Keep the published figures and numerical data under version control.

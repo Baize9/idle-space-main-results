@@ -1,0 +1,31 @@
+Idle Space main-result validation report
+Mode: PAPER
+MATLAB seed: 20260723
+Simulation: 20 replications x 100000 cycles/checkpoint
+muY = 1.000000 ms; muX = 0.750000 ms; L = 8000 bits
+Physical payload ceiling = 10.666666666667 Mbps
+Scope: cycle-start commitment class; zero-wait means N == 0
+
+Distribution: Exp
+Update variance = 1.000000000000 ms^2; cY^2 = 1.000000000000
+Unconstrained AoI = 1.981385691499 ms
+R_sym = 1.430857384722 Mbps
+Zero-wait AoI = 2.000000000000 ms
+R_ZW = 2.569753684199 Mbps
+R_ZW / physical ceiling = 0.240914407894
+Max absolute relative simulation error = 0.20093317 percent
+R_ZW zero-wait target within 95% CI = 1
+
+Distribution: HE_2
+Update variance = 2.000000000000 ms^2; cY^2 = 2.000000000000
+Unconstrained AoI = 2.339824430023 ms
+R_sym = 3.230844255312 Mbps
+Zero-wait AoI = 2.500000000000 ms
+R_ZW = 5.736494355955 Mbps
+R_ZW / physical ceiling = 0.537796345871
+Max absolute relative simulation error = 0.20327206 percent
+R_ZW zero-wait target within 95% CI = 1
+
+All stored simulation checkpoints: 14
+Acceptance threshold = 0.4000 percent
+STATUS: PASS

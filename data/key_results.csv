@@ -1,0 +1,3 @@
+distribution,update_variance_ms2,update_scv,unconstrained_AoI_ms,R_sym_Mbps,zero_wait_AoI_ms,R_ZW_Mbps,R_ZW_over_ceiling,physical_ceiling_Mbps,max_abs_relative_AoI_error_percent,R_ZW_within_95pct_CI
+Exp,1,1,1.98138569149887,1.43085738472183,2,2.56975368419889,0.240914407893646,10.6666666666667,0.200933165509534,1
+HE_2,2,2,2.33982443002333,3.23084425531229,2.5,5.73649435595472,0.537796345870755,10.6666666666667,0.203272056942477,1
